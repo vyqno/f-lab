@@ -1,0 +1,19 @@
+{
+  "name": "express-task-manager",
+  "version": "1.0.0",
+  "description": "A beginner-readable in-memory to-do API using Express.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "express",
+    "todo",
+    "api"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
