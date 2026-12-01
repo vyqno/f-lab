@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Inventory Management System</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-app="inventory">
+    <main>
+      <header>
+        <h1>Inventory Management System</h1>
+        <p>Track products, quantities, and stock value.</p>
+      </header>
+      <section class="panel" aria-labelledby="form-title">
+        <h2 id="form-title">Product details</h2>
+        <form id="record-form" novalidate>
+          <div class="form-grid">
+            <label
+              >Product ID<input name="id" required autocomplete="off" /></label
+            ><label>Product Name<input name="name" required /></label
+            ><label
+              >Category<select name="category" required>
+                <option value="">Choose category</option>
+                <option>Electronics</option>
+                <option>Clothing</option>
+                <option>Food</option>
+                <option>Other</option>
+              </select></label
+            ><label
+              >Price<input
+                name="price"
+                type="number"
+                min="0"
+                step="any"
+                required /></label
+            ><label
+              >Quantity<input
+                name="quantity"
+                type="number"
+                min="0"
+                step="1"
+                required /></label
+            ><button id="submit-button" type="submit">Add Product</button>
+          </div>
+          <p
+            id="form-message"
+            class="form-message"
+            role="alert"
+            aria-live="polite"
+          ></p>
+          <button id="cancel-edit" class="secondary" type="button">
+            Cancel Edit
+          </button>
+        </form>
+      </section>
+      <section class="stats" aria-label="Inventory statistics">
+        <article class="stat">
+          <strong id="stat-one">0</strong><span>Total Products</span>
+        </article>
+        <article class="stat">
+          <strong id="stat-two">$0.00</strong><span>Inventory Value</span>
+        </article>
+        <article class="stat">
+          <strong id="stat-three">0</strong><span>Low Stock Items</span>
+        </article>
+      </section>
+      <section class="panel">
+        <div class="controls">
+          <label
+            >Search products<input
+              id="search"
+              type="search"
+              placeholder="Search by product name" /></label
+          ><label
+            >Category<select id="filter">
+              <option value="all">All Categories</option>
+              <option>Electronics</option>
+              <option>Clothing</option>
+              <option>Food</option>
+              <option>Other</option>
+            </select></label
+          >
+        </div>
+      </section>
+      <section class="panel table-wrap" aria-labelledby="table-title">
+        <h2 id="table-title">Product records</h2>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">ID</th>
+              <th scope="col">Name</th>
+              <th scope="col">Category</th>
+              <th scope="col">Price</th>
+              <th scope="col">Quantity</th>
+              <th scope="col">Status</th>
+              <th scope="col">Inventory Value</th>
+              <th scope="col">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="records-body"></tbody>
+        </table>
+      </section>
+      <footer>
+        Vanilla HTML, CSS and JavaScript · Data is saved in this browser.
+      </footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

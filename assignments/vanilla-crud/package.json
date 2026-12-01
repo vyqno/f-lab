@@ -1,0 +1,11 @@
+{
+  "name": "vanilla-crud-coursework",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "jsdom": "^27.2.0"
+  }
+}
